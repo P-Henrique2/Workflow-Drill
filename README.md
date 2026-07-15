@@ -20,6 +20,13 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Known limitation
+
+The settings form (built via round two's precise prompt) works and is
+fully tested, but the AI never added a link to it from the home page —
+visit `http://localhost:3000/settings` directly. This is called out in
+WORKFLOW.md as an example of a gap that survived even a careful prompt.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
